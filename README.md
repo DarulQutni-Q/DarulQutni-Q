@@ -31,7 +31,7 @@ Sistem Informasi · Student · Developer
 </tr>
 </table>
 
-Just an Information Systems student exploring DevOps, Linux setups, and building simple tools. Always open to connect and learn!
+Information Systems student and OSS contributor, learning infrastructure and DevOps. Always open to connect and learn.
 
 <!-- cool-readme:start -->
 <!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
