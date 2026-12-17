@@ -31,7 +31,9 @@ Sistem Informasi · Student · Developer
 </tr>
 </table>
 
-Information Systems student and OSS contributor, learning infrastructure and DevOps. Always open to connect and learn.
+Information Systems student and open-source contributor, learning infrastructure and DevOps. Always open to connect and learn.
+
+Portfolio: https://darulqutni.is-a.dev
 
 <!-- cool-readme:start -->
 <!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
